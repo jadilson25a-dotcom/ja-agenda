@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:id="@+id/conteudo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/titulo" style="@style/Titulo" />
+        <TextView style="@style/Rotulo" android:text="Cliente" />
+        <Spinner android:id="@+id/cliente" android:layout_width="match_parent" android:layout_height="48dp" />
+        <Button android:id="@+id/novoCliente" style="@style/BotaoSecundario" android:text="Novo cliente" />
+        <TextView style="@style/Rotulo" android:text="Quando" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="6dp">
+            <Button android:id="@+id/data" style="@style/BotaoSecundario" android:layout_width="0dp"
+                android:layout_weight="3" android:layout_marginRight="8dp" />
+            <Button android:id="@+id/hora" style="@style/BotaoSecundario" android:layout_width="0dp"
+                android:layout_weight="2" />
+        </LinearLayout>
+        <TextView style="@style/Rotulo" android:text="Duração" />
+        <Spinner android:id="@+id/duracao" android:layout_width="match_parent" android:layout_height="48dp" />
+        <TextView style="@style/Rotulo" android:text="Serviço" />
+        <EditText android:id="@+id/servico" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textCapSentences" />
+        <TextView style="@style/Rotulo" android:text="Valor (R$)" />
+        <EditText android:id="@+id/valor" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="numberDecimal" android:digits="0123456789,." android:hint="0,00" />
+        <TextView style="@style/Rotulo" android:text="Lembrete automático no WhatsApp" />
+        <Spinner android:id="@+id/lembrete" android:layout_width="match_parent" android:layout_height="48dp" />
+        <TextView style="@style/Rotulo" android:text="Falar pelo" />
+        <RadioGroup android:id="@+id/app" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/appBusiness" android:layout_width="match_parent"
+                android:layout_height="40dp" android:text="WhatsApp Business" />
+            <RadioButton android:id="@+id/appNormal" android:layout_width="match_parent"
+                android:layout_height="40dp" android:text="WhatsApp" />
+        </RadioGroup>
+        <TextView android:id="@+id/rotuloSituacao" style="@style/Rotulo" android:text="Situação" />
+        <Spinner android:id="@+id/situacao" android:layout_width="match_parent" android:layout_height="48dp" />
+        <Button android:id="@+id/salvar" style="@style/BotaoPrincipal" android:layout_marginTop="24dp" android:text="Salvar" />
+        <Button android:id="@+id/excluir" style="@style/BotaoSecundario" android:layout_marginTop="10dp"
+            android:text="Excluir horário" android:textColor="@color/erro" />
+    </LinearLayout>
+</ScrollView>

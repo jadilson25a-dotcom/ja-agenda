@@ -1,0 +1,14 @@
+# chave de assinatura: nunca no repositório
+chave/
+*.jks
+senha.txt
+
+build/
+libs/
+*.apk
+*.aab
+
+chave*
+*.keystore
+.env
+*backup*.json

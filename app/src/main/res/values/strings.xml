@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JA Agenda</string>
+    <string name="servico_nome">JA Agenda: envio automático</string>
+    <string name="servico_descricao">Na hora que você marcou, o JA Agenda abre a conversa no WhatsApp ou WhatsApp Business e toca no botão de enviar.\n\nPara isso o serviço lê a tela somente desses dois apps, só para achar o campo de texto e o botão de enviar de um envio agendado. Nada do que aparece na tela é guardado nem enviado para lugar nenhum. O app não usa internet.</string>
+    <string name="divulgacao_titulo">Permissão de Acessibilidade</string>
+    <string name="divulgacao">O JA Agenda usa o serviço de Acessibilidade do Android para enviar sozinho as mensagens que você agendou.\n\nO que ele faz: na hora marcada, abre a conversa no WhatsApp ou WhatsApp Business e toca em enviar.\n\nO que ele lê: a tela somente desses dois apps, só para achar o campo de texto e o botão de enviar.\n\nO que ele não faz: não guarda nem envia o que aparece na tela, não mexe em outros apps e não usa internet.\n\nO WhatsApp não gosta de envio automático e pode restringir contas. Use para poucas mensagens, para quem já conversa com você.\n\nVocê pode desligar quando quiser nas configurações de Acessibilidade. Sem essa permissão o app continua funcionando como lembrete.</string>
+    <string name="concordo">Concordo</string>
+    <string name="agora_nao">Agora não</string>
+</resources>

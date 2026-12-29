@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:id="@+id/conteudo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Titulo" android:text="Importar vencimentos" />
+        <TextView style="@style/Rotulo"
+            android:text="Arquivo CSV com os títulos nome, telefone e vencimento. A coluna valor é opcional. Cada vencimento ganha um aviso 2 dias antes, no horário dos avisos (9h, se você não mudar), que se repete todo mês." />
+        <TextView style="@style/Rotulo" android:text="Chave Pix (fica só neste celular)" />
+        <EditText android:id="@+id/pix" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textNoSuggestions" />
+        <TextView style="@style/Rotulo" android:text="Mensagem ({nome}, {valor}, {data}, {usuario} e {pix} são trocados sozinhos)" />
+        <EditText android:id="@+id/modelo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textMultiLine|textCapSentences" android:gravity="top" android:minLines="3" />
+        <TextView style="@style/Rotulo" android:text="Falar pelo" />
+        <RadioGroup android:id="@+id/app" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/appBusiness" android:layout_width="match_parent"
+                android:layout_height="40dp" android:text="WhatsApp Business" />
+            <RadioButton android:id="@+id/appNormal" android:layout_width="match_parent"
+                android:layout_height="40dp" android:text="WhatsApp" />
+        </RadioGroup>
+        <Switch android:id="@+id/automatico" android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Enviar sozinho" android:textSize="16sp" android:checked="true" />
+        <Button android:id="@+id/escolher" style="@style/BotaoSecundario" android:layout_marginTop="12dp"
+            android:text="Escolher arquivo" />
+        <TextView android:id="@+id/previa" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:textColor="@color/texto" android:textSize="15sp" />
+        <Button android:id="@+id/agendar" style="@style/BotaoPrincipal" android:layout_marginTop="18dp"
+            android:text="Agendar avisos" android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

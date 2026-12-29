@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/cartao"
+    android:padding="14dp" android:layout_marginBottom="10dp" android:elevation="1dp">
+    <TextView android:id="@+id/nome" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/texto" android:textSize="16sp" android:textStyle="bold" />
+    <TextView android:id="@+id/detalhe" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/texto_suave" android:textSize="14sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="8dp">
+        <Button android:id="@+id/acao1" style="@style/BotaoSecundario" android:layout_width="0dp"
+            android:layout_height="40dp" android:layout_weight="1" android:layout_marginRight="8dp" />
+        <Button android:id="@+id/acao2" style="@style/BotaoSecundario" android:layout_width="0dp"
+            android:layout_height="40dp" android:layout_weight="1" />
+    </LinearLayout>
+    <Button android:id="@+id/renovou" style="@style/BotaoSecundario" android:layout_height="40dp"
+        android:layout_marginTop="8dp" android:text="Renovou" android:visibility="gone" />
+</LinearLayout>

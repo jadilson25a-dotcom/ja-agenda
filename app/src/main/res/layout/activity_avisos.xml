@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:id="@+id/conteudo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Titulo" android:text="Editar todos os avisos" />
+        <TextView style="@style/Rotulo" android:text="Horário dos avisos" />
+        <Button android:id="@+id/hora" style="@style/BotaoSecundario" />
+        <TextView style="@style/Rotulo" android:text="Chave Pix (fica só neste celular)" />
+        <EditText android:id="@+id/pix" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textNoSuggestions" />
+        <TextView style="@style/Rotulo" android:text="Mensagem ({nome}, {valor}, {data}, {usuario} e {pix} são trocados sozinhos)" />
+        <EditText android:id="@+id/modelo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="textMultiLine|textCapSentences" android:gravity="top" android:minLines="3" />
+        <TextView android:id="@+id/previa" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="14dp" android:textColor="@color/texto" android:textSize="15sp" />
+        <Button android:id="@+id/mudar" style="@style/BotaoPrincipal" android:layout_marginTop="18dp" />
+    </LinearLayout>
+</ScrollView>

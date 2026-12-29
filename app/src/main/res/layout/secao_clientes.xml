@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <Button android:id="@+id/importar" style="@style/BotaoSecundario" android:text="Importar lista de vencimentos" />
+    <Button android:id="@+id/backup" style="@style/BotaoSecundario" android:layout_marginTop="10dp"
+        android:text="Backup" />
+    <TextView android:id="@+id/tituloSumidos" style="@style/Secao" android:textColor="@color/erro" />
+    <LinearLayout android:id="@+id/listaSumidos" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView android:id="@+id/tituloClientes" style="@style/Secao" />
+    <LinearLayout android:id="@+id/listaClientes" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" />
+</LinearLayout>

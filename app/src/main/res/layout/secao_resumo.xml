@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal">
+        <TextView android:id="@+id/anterior" style="@style/Seta" android:text="‹" android:contentDescription="Mês anterior" />
+        <TextView android:id="@+id/periodo" style="@style/Periodo" />
+        <TextView android:id="@+id/proximo" style="@style/Seta" android:text="›" android:contentDescription="Próximo mês" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/cartao" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Entrou no mês" android:textColor="@color/texto_suave" android:textSize="14sp" />
+        <TextView android:id="@+id/recebido" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/ok" android:textSize="34sp" android:textStyle="bold" />
+        <TextView android:id="@+id/detalhes" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/texto" android:textSize="15sp" android:layout_marginTop="10dp"
+            android:lineSpacingExtra="4dp" />
+    </LinearLayout>
+</LinearLayout>

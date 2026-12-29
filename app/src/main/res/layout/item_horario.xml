@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:background="@drawable/cartao"
+    android:layout_marginBottom="8dp" android:elevation="1dp">
+    <View android:id="@+id/faixa" android:layout_width="6dp" android:layout_height="match_parent" />
+    <LinearLayout android:layout_width="64dp" android:layout_height="wrap_content" android:orientation="vertical"
+        android:paddingTop="14dp" android:paddingLeft="10dp">
+        <TextView android:id="@+id/inicio" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/texto" android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:id="@+id/fim" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="@color/texto_suave" android:textSize="13sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical" android:padding="14dp">
+        <TextView android:id="@+id/nome" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/texto" android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:id="@+id/detalhe" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/texto_suave" android:textSize="14sp" />
+        <TextView android:id="@+id/situacao" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textSize="12sp" android:layout_marginTop="4dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginTop="8dp">
+            <Button android:id="@+id/acao1" style="@style/BotaoSecundario" android:layout_width="0dp"
+                android:layout_height="40dp" android:layout_weight="1" android:layout_marginRight="8dp" />
+            <Button android:id="@+id/acao2" style="@style/BotaoSecundario" android:layout_width="0dp"
+                android:layout_height="40dp" android:layout_weight="1" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

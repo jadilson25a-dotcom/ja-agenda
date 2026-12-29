@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/cartao"
+    android:padding="16dp" android:layout_marginBottom="12dp" android:elevation="1dp">
+    <TextView android:id="@+id/nome" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/texto" android:textSize="17sp" android:textStyle="bold" />
+    <TextView android:id="@+id/quando" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/primaria" android:textSize="13sp" android:layout_marginTop="2dp" />
+    <TextView android:id="@+id/texto" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/texto_suave" android:textSize="14sp" android:layout_marginTop="6dp"
+        android:maxLines="3" android:ellipsize="end" />
+    <TextView android:id="@+id/situacao" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="12sp" android:layout_marginTop="8dp" />
+    <Button android:id="@+id/acao" style="@style/BotaoSecundario" android:layout_marginTop="8dp" />
+</LinearLayout>

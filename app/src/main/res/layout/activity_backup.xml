@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:id="@+id/conteudo" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <TextView style="@style/Titulo" android:text="Backup" />
+        <TextView style="@style/Rotulo"
+            android:text="O arquivo leva clientes, telefones, vencimentos, horários, o que entrou das renovações e o texto dos avisos, com a tua chave Pix. Ele não tem senha: guarde num lugar só teu." />
+        <Button android:id="@+id/salvar" style="@style/BotaoPrincipal" android:layout_marginTop="20dp"
+            android:text="Salvar backup" />
+        <Button android:id="@+id/restaurar" style="@style/BotaoSecundario" android:layout_marginTop="12dp"
+            android:text="Restaurar um backup" />
+        <TextView android:id="@+id/estado" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textColor="@color/texto" android:textSize="15sp" />
+    </LinearLayout>
+</ScrollView>

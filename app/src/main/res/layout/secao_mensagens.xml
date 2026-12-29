@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="44dp" android:orientation="horizontal"
+        android:layout_marginBottom="12dp">
+        <TextView android:id="@+id/abaPendentes" style="@style/Aba" />
+        <TextView android:id="@+id/abaFeitas" style="@style/Aba" />
+    </LinearLayout>
+    <Button android:id="@+id/editarAvisos" style="@style/BotaoSecundario" android:layout_marginBottom="12dp"
+        android:text="Editar todos os avisos" android:visibility="gone" />
+    <LinearLayout android:id="@+id/lista" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical" />
+    <TextView android:id="@+id/vazio" style="@style/Vazio" />
+</LinearLayout>
