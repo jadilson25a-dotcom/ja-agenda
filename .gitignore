@@ -12,3 +12,4 @@ chave*
 *.keystore
 .env
 *backup*.json
+!/JA-Agenda.apk

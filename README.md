@@ -2,6 +2,14 @@
 
 App Android para agendar mensagens no WhatsApp e no WhatsApp Business. Sem anúncio, grátis e sem internet: tudo fica no celular.
 
+## [Baixar o APK](https://github.com/jadilson25a-dotcom/ja-agenda/raw/main/JA-Agenda.apk)
+
+Versão 0.9, para Android 7 ou mais novo. Depois de baixar, abra o arquivo no celular. Se o Android pedir, autorize instalar apps desta fonte.
+
+O arquivo de backup do app leva os telefones dos seus clientes e a sua chave Pix. Não publique nem mande para outras pessoas.
+
+## O que faz
+
 - Escolhe o contato, escreve a mensagem, marca dia e hora.
 - Repete toda semana, todo mês ou todo ano (aniversário).
 - Envia sozinho (com o serviço de Acessibilidade ligado) ou só lembra e abre a conversa com o texto pronto.
